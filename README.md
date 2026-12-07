@@ -1,5 +1,5 @@
 # NOTE - This is a beta version of ColabFold with Reusing of MSAs
-Please make an issue if anything is unclear or not working. Thank you!      
+Please let us know if anything is unclear or not working. Thank you!      
 Specific intructions for using the highthroughput version can be found in, `how_to_run_highthroughput_screens.md`.    
 
 # ColabFold - v1.6.3
